@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samuel Soares — Product Owner | Projetos | Suporte a Aplicações</title>
+<meta name="description" content="Portfólio de Samuel Soares: Product Owner e Analista de Projetos com base técnica em suporte a aplicações. Cases com resultados.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#14213d; --ink-soft:#3d4a66; --muted:#6b7590; --line:#e3e6ee;
+    --bg:#faf8f4; --card:#ffffff; --accent:#e4572e; --accent-soft:#fdebe5; --navy:#1f3a5f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:17px}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  nav{position:sticky;top:0;z-index:10;background:rgba(250,248,244,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+  nav .logo{font-family:Fraunces,serif;font-weight:700;font-size:20px;text-decoration:none}
+  nav .logo span{color:var(--accent)}
+  nav ul{display:flex;gap:26px;list-style:none;font-size:15px;font-weight:500}
+  nav ul a{text-decoration:none;color:var(--ink-soft)}
+  nav ul a:hover{color:var(--accent)}
+
+  header.hero{padding:96px 0 72px}
+  .eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:6px 12px;border-radius:999px;margin-bottom:22px}
+  h1{font-family:Fraunces,serif;font-size:clamp(40px,6vw,68px);line-height:1.05;letter-spacing:-.02em;max-width:820px}
+  h1 em{font-style:normal;color:var(--accent)}
+  .hero p.lead{font-size:20px;color:var(--ink-soft);max-width:680px;margin:26px 0 34px}
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;padding:13px 22px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--ink);transition:.2s}
+  .btn.primary{background:var(--ink);color:#fff}
+  .btn.primary:hover{background:var(--accent);border-color:var(--accent)}
+  .btn:not(.primary):hover{border-color:var(--accent);color:var(--accent)}
+
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:64px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .stat b{display:block;font-family:Fraunces,serif;font-size:34px;color:var(--navy);line-height:1.1}
+  .stat span{font-size:14px;color:var(--muted)}
+
+  section{padding:80px 0;border-top:1px solid var(--line)}
+  h2{font-family:Fraunces,serif;font-size:clamp(30px,4vw,42px);letter-spacing:-.01em;margin-bottom:14px}
+  .sub{color:var(--muted);max-width:620px;margin-bottom:44px}
+
+  .timeline{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;min-width:180px;flex:1}
+  .step small{display:block;font-size:12px;color:var(--muted);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+  .step strong{font-size:16px}
+  .arrow{color:var(--accent);font-weight:700;font-size:20px}
+
+  .cases{display:grid;gap:22px}
+  .case{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:34px;display:grid;grid-template-columns:200px 1fr;gap:30px}
+  .case .tag{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+  .case .metric{font-family:Fraunces,serif;font-size:30px;line-height:1.15;color:var(--navy);margin-top:10px}
+  .case h3{font-size:22px;margin-bottom:14px}
+  .case dl{display:grid;gap:10px}
+  .case dt{font-size:13px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .case dd{color:var(--ink-soft);margin-bottom:4px}
+
+  .project{background:var(--ink);color:#fff;border-radius:22px;padding:46px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+  .project h3{font-family:Fraunces,serif;font-size:34px;margin-bottom:14px}
+  .project p{color:#c9d1e3;margin-bottom:14px}
+  .project ul{list-style:none;display:grid;gap:10px;margin-bottom:26px}
+  .project li{padding-left:22px;position:relative;color:#e6eaf3}
+  .project li:before{content:"→";position:absolute;left:0;color:var(--accent)}
+  .project .btn{border-color:#fff;color:#fff}
+  .project .btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+  .flow{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:26px;display:grid;gap:12px}
+  .flow div{background:rgba(255,255,255,.08);border-radius:10px;padding:12px 16px;font-size:15px}
+  .flow div b{color:var(--accent);margin-right:8px}
+
+  .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .skillbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .skillbox h4{font-size:15px;margin-bottom:12px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{font-size:13px;background:var(--bg);border:1px solid var(--line);padding:5px 10px;border-radius:999px;color:var(--ink-soft)}
+
+  footer{padding:80px 0 60px;border-top:1px solid var(--line)}
+  footer .contact{display:flex;flex-wrap:wrap;justify-content:space-between;gap:30px;align-items:flex-end}
+  footer h2{max-width:560px}
+  footer small{display:block;margin-top:50px;color:var(--muted);font-size:13px}
+
+  @media (max-width:820px){
+    nav ul{display:none}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .case{grid-template-columns:1fr;gap:14px;padding:26px}
+    .project{grid-template-columns:1fr;padding:30px}
+    .skills{grid-template-columns:1fr}
+    .arrow{display:none}
+    header.hero{padding:64px 0 48px}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#">Samuel<span>.</span></a>
+    <ul>
+      <li><a href="#trajetoria">Trajetória</a></li>
+      <li><a href="#cases">Cases</a></li>
+      <li><a href="#projeto">TavernHost</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Product Owner · Projetos · Suporte a Aplicações</span>
+    <h1>Conheço o atendimento <em>dos dois lados</em>: de quem atende e de quem constrói o produto.</h1>
+    <p class="lead">Sou Samuel Soares. Comecei no suporte técnico, passei pelo suporte a aplicações N2/N3 e cheguei a Product Owner em produtos de varejo de telecom para Claro e TIM. Transformo dor do usuário em entrega, com dados e base técnica.</p>
+    <div class="btns">
+      <a class="btn primary" href="#cases">Ver cases</a>
+      <a class="btn" href="Samuel_Soares_Curriculo.pdf" target="_blank" rel="noopener">Baixar currículo</a>
+      <a class="btn" href="https://www.linkedin.com/in/samuel-soares-06a515275" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>3h → 6min</b><span>rotina semanal automatizada em Python</span></div>
+      <div class="stat"><b>3% → 47%</b><span>dos projetos com documentação</span></div>
+      <div class="stat"><b>15 → 5</b><span>status de chamados após reestruturação</span></div>
+      <div class="stat"><b>400+</b><span>chats por semana no suporte</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="trajetoria">
+  <div class="wrap">
+    <h2>Trajetória</h2>
+    <p class="sub">Duas promoções internas em pouco mais de dois anos, sempre levando a experiência de uma etapa para a próxima.</p>
+    <div class="timeline">
+      <div class="step"><small>2024</small><strong>Suporte Técnico</strong><br><span style="color:var(--muted);font-size:14px">Rede Banda Larga</span></div>
+      <span class="arrow">→</span>
+      <div class="step"><small>2024–2025</small><strong>Suporte a Aplicações</strong><br><span style="color:var(--muted);font-size:14px">TradeUp Group</span></div>
+      <span class="arrow">→</span>
+      <div class="step"><small>2025–2026</small><strong>Analista de Projetos</strong><br><span style="color:var(--muted);font-size:14px">TradeUp Group</span></div>
+      <span class="arrow">→</span>
+      <div class="step"><small>2026</small><strong>Product Owner</strong><br><span style="color:var(--muted);font-size:14px">TradeUp Group</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="cases">
+  <div class="wrap">
+    <h2>Cases</h2>
+    <p class="sub">Problema, o que eu fiz e o resultado.</p>
+    <div class="cases">
+
+      <article class="case">
+        <div><span class="tag">Product Owner</span><div class="metric">App em produção, aprovado em pen test</div></div>
+        <div>
+          <h3>TIM+Vendas: assumir um projeto crítico no meio da crise</h3>
+          <dl>
+            <dt>Contexto</dt><dd>A líder do projeto entrou de licença, o tech lead saiu e, na reta final da V1, o cliente dividiu a diretoria: cada produto do app passou a ter o seu diretor.</dd>
+            <dt>O que eu fiz</dt><dd>Assumi a condução, fiz o onboarding do novo tech lead, montei um war room com devs de diferentes times, repriorizei as entregas com os novos diretores e renegociei prazos. Redesenhei o fluxo de compra com UX e testei as entregas na ausência de QA.</dd>
+            <dt>Resultado</dt><dd>Checkout completo com cartão de crédito aprovado em pen test e app publicado nas lojas. Em paralelo à V2, desenhei um hub de integrações reaproveitável pelas demais diretorias.</dd>
+          </dl>
+        </div>
+      </article>
+
+      <article class="case">
+        <div><span class="tag">Analista de Projetos</span><div class="metric">De 3% para 47% dos projetos documentados</div></div>
+        <div>
+          <h3>Documentação enxuta para muitos projetos simultâneos</h3>
+          <dl>
+            <dt>Contexto</dt><dd>A empresa tocava muitos projetos ao mesmo tempo, e menos de 3% tinham qualquer documentação.</dd>
+            <dt>O que eu fiz</dt><dd>Criei um modelo enxuto baseado em Lean Canvas, com escopo in/out, user stories e critérios de aceite: o essencial, sem burocratizar a entrega.</dd>
+            <dt>Resultado</dt><dd>Quando saí, cerca de 47% dos projetos tinham documentação inicial e em progressão.</dd>
+          </dl>
+        </div>
+      </article>
+
+      <article class="case">
+        <div><span class="tag">Suporte a Aplicações</span><div class="metric">3 horas → 6 minutos</div></div>
+        <div>
+          <h3>Automação da atualização de preços de aparelhos</h3>
+          <dl>
+            <dt>Contexto</dt><dd>Toda semana, a mudança em massa dos valores de aparelhos conforme o plano do cliente exigia montar planilhas de importação à mão.</dd>
+            <dt>O que eu fiz</dt><dd>Automatizei em Python a montagem das planilhas para importação no sistema interno.</dd>
+            <dt>Resultado</dt><dd>Uma rotina semanal de 3 horas passou a levar 6 minutos, cerca de 97% mais rápida.</dd>
+          </dl>
+        </div>
+      </article>
+
+      <article class="case">
+        <div><span class="tag">Suporte a Aplicações</span><div class="metric">De ~15 para 5 status de chamados</div></div>
+        <div>
+          <h3>Chatbot e triagem de chamados guiados por dados</h3>
+          <dl>
+            <dt>Contexto</dt><dd>Assuntos do chatbot pouco usados, ou escolhidos para falar de outros temas, distorciam os dados; e o excesso de status dificultava achar e resolver chamados.</dd>
+            <dt>O que eu fiz</dt><dd>Analisei o percentual de uso de cada assunto, revisei as opções do bot e redesenhei as categorias de chamados.</dd>
+            <dt>Resultado</dt><dd>Status reduzidos de cerca de 15 para 5, com busca mais rápida e resolução mais eficiente.</dd>
+          </dl>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="projeto">
+  <div class="wrap">
+    <div class="project">
+      <div>
+        <span class="eyebrow">Projeto pessoal</span>
+        <h3>TavernHost</h3>
+        <p>Plataforma web de RPG on-line que concebi e conduzi de ponta a ponta, usando IA para a implementação.</p>
+        <ul>
+          <li>Login, pagamentos e banco de dados na nuvem</li>
+          <li>IA generativa conduzindo as partidas</li>
+          <li>~170 entregas em pouco mais de um mês</li>
+        </ul>
+        <a class="btn" href="https://tavernhost.online" target="_blank" rel="noopener">Conhecer o TavernHost</a>
+      </div>
+      <div class="flow">
+        <div><b>1</b>Desenho do fluxo no FigJam</div>
+        <div><b>2</b>Regras de negócio e escopo da entrega</div>
+        <div><b>3</b>Implementação com IA</div>
+        <div><b>4</b>Revisão, testes e validação</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="competencias">
+  <div class="wrap">
+    <h2>Competências</h2>
+    <p class="sub">Produto e projetos na frente, com base técnica para conversar de igual para igual com o desenvolvimento.</p>
+    <div class="skills">
+      <div class="skillbox"><h4>Produto e projetos</h4><div class="chips">
+        <span class="chip">Gestão de backlog</span><span class="chip">User stories</span><span class="chip">Critérios de aceite</span><span class="chip">Negociação com stakeholders</span><span class="chip">War room</span><span class="chip">Lean Canvas</span></div></div>
+      <div class="skillbox"><h4>Métodos e ferramentas</h4><div class="chips">
+        <span class="chip">Scrum</span><span class="chip">Kanban</span><span class="chip">Lean</span><span class="chip">Jira</span><span class="chip">Trello</span><span class="chip">FigJam</span><span class="chip">IA aplicada</span></div></div>
+      <div class="skillbox"><h4>Base técnica</h4><div class="chips">
+        <span class="chip">SQL</span><span class="chip">APIs REST</span><span class="chip">Postman</span><span class="chip">Kibana</span><span class="chip">Grafana</span><span class="chip">Python</span><span class="chip">Cypress</span></div></div>
+    </div>
+  </div>
+</section>
+
+<footer id="contato">
+  <div class="wrap">
+    <div class="contact">
+      <h2>Vamos conversar sobre o seu próximo produto?</h2>
+      <div class="btns">
+        <a class="btn primary" href="mailto:smlsoares02@gmail.com">smlsoares02@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/samuel-soares-06a515275" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <small>© 2026 Samuel Soares · Carapicuíba, SP</small>
+  </div>
+</footer>
+
+</body>
+</html>
